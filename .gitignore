@@ -1,0 +1,31 @@
+node_modules
+dist
+# runtime files copied from node_modules by scripts/vendor.mjs
+public/vendor
+# desktop installers (npm run dist:app)
+release
+
+# sample photos (made by scripts/sample-photos.mjs) and benchmark data: labels and caches of private photos
+test-photos
+eval
+# language data the text-reading benchmark downloads next to where it runs
+*.traineddata
+
+# local working files: assistant notes and settings, design drafts
+.claude
+CLAUDE.md
+design
+research_notes
+reports
+
+# never commit these
+.env
+.env.*
+*.pem
+*.key
+*.lumen-index
+.DS_Store
+Thumbs.db
+
+# Lumen Pro (closed): its own private repository, checked out here
+pro

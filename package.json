@@ -1,0 +1,129 @@
+{
+  "name": "lumen",
+  "private": true,
+  "version": "0.3.3",
+  "description": "Private AI photo search that runs entirely in the browser. Nothing is uploaded.",
+  "author": "Aaryanxvi (https://github.com/Aaryanxvi)",
+  "license": "Apache-2.0",
+  "homepage": "https://aaryanxvi.github.io/lumen-photo-search/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aaryanxvi/lumen-photo-search.git"
+  },
+  "bugs": "https://github.com/Aaryanxvi/lumen-photo-search/issues",
+  "type": "module",
+  "main": "electron/main.mjs",
+  "scripts": {
+    "predev": "node scripts/vendor.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/vendor.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "e2e": "node scripts/e2e.mjs",
+    "app": "node scripts/vendor.mjs && vite build && electron .",
+    "dist:app": "npm run build && electron-builder --publish never"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@huggingface/transformers": "^4.3.2",
+    "exifr": "^7.1.3",
+    "fflate": "^0.8.3",
+    "heic-to": "^1.6.7",
+    "mediabunny": "^1.66.6",
+    "onnxruntime-web": "1.31.0-dev.20260914-8d85527a0",
+    "tesseract.js": "^7.0.0",
+    "three": "^0.187.0",
+    "topojson-client": "^3.1.0",
+    "utif": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "@types/three": "^0.187.0",
+    "@types/topojson-client": "^3.1.5",
+    "all-the-cities": "^3.1.0",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "piexifjs": "^1.0.6",
+    "playwright-core": "^1.65.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "build": {
+    "appId": "io.github.aaryanxvi.lumen",
+    "productName": "Lumen",
+    "copyright": "© 2026 Aaryanxvi",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**",
+      "electron/**",
+      "pro/licence.mjs",
+      "pro/app/**",
+      "package.json",
+      "!node_modules/**"
+    ],
+    "electronFuses": {
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true
+    },
+    "icon": "build/icon.png",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "Lumen-Setup.${ext}",
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "runAfterFinish": true
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "universal"
+          ]
+        }
+      ],
+      "category": "public.app-category.photography",
+      "icon": "build/icon-mac.png",
+      "artifactName": "Lumen-Mac.${ext}",
+      "identity": "-",
+      "hardenedRuntime": false
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "deb",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "category": "Graphics",
+      "icon": "build/icons",
+      "artifactName": "Lumen-Linux.${ext}",
+      "maintainer": "Aaryanxvi <122669228+Aaryanxvi@users.noreply.github.com>",
+      "synopsis": "Private AI photo search"
+    }
+  }
+}

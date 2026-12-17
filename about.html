@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Lumen Photo Search: Features, Privacy, Browsers</title>
+<meta name="description" content="What Lumen photo search does, how it keeps your photos on your device, and which browsers and photo formats it supports.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About Lumen Photo Search: Features, Privacy, Browsers">
+<meta property="og:description" content="What Lumen photo search does, how it keeps your photos on your device, and which browsers and photo formats it supports.">
+<meta name="theme-color" content="#E8501F">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./src/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How does Lumen find a photo from a description?", "acceptedAnswer": { "@type": "Answer", "text": "Lumen photo search uses SigLIP, an AI model that relates images to words, running in your browser. It describes each photo once, then matches your words against those descriptions." } },
+    { "@type": "Question", "name": "Can I search photos on an external drive or a NAS?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, if your computer can open the folder. Save the Lumen photo search index into that folder and it is searchable on any computer without indexing again." } },
+    { "@type": "Question", "name": "Why does Lumen download a large file the first time?", "acceptedAnswer": { "@type": "Answer", "text": "It is the search model, 200 to 300 MB depending on your device. Lumen photo search runs on your device, so the model downloads once and stays in your browser." } }
+  ]
+}
+</script>
+<meta name="author" content="Aaryanxvi">
+<!-- the theme chosen in the app applies here too (a file, not an inline script: the security policy blocks those) -->
+<script vite-ignore src="./about.js"></script>
+</head>
+<body class="page" data-state="empty">
+<svg class="lens-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><clipPath id="lm-dusk-rim"><circle r="224"/></clipPath><clipPath id="lm-dusk-n"><rect x="-600" y="-61.5" width="1200" height="1200"/></clipPath></defs></svg>
+
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="./#home"><svg class="mark" viewBox="-256 -256 512 512" aria-hidden="true" focusable="false"><g clip-path="url(#lm-dusk-rim)"><g class="dk-s"><g transform="rotate(41.4)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#BC8E74"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g><g transform="rotate(92.9)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#D97A4E"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g><g transform="rotate(144.3)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#E8501F"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g><g transform="rotate(195.7)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#B8431C"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g><g transform="rotate(247.1)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#8A3716"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g><g transform="rotate(298.6)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#B8431C"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g><g transform="rotate(350)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#E8501F"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g></g></g></svg>Lumen</a>
+  <a class="reconnect" href="./">Open Lumen</a>
+  <a class="proof getapp" id="get-app" href="./desktop.html" aria-label="Desktop app" title="Get Lumen as an app on this computer"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><span>Desktop app</span></a>
+  <button class="iconbtn" id="theme" type="button" aria-label="Switch theme">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2M12 19.2v2M2.8 12h2M19.2 12h2M5.5 5.5l1.4 1.4M17.1 17.1l1.4 1.4M5.5 18.5l1.4-1.4M17.1 6.9l1.4-1.4"/></svg>
+  </button>
+</nav>
+
+<main class="top">
+  <header class="hero slim wrap">
+    <div class="sec-head rise">
+      <h1>About Lumen photo search</h1>
+      <p>What it does, how it keeps your photos private, and what it needs.</p>
+    </div>
+  </header>
+
+  <article class="about wrap">
+    <section>
+      <h2>What Lumen photo search does</h2>
+      <dl class="feats">
+        <div><dt>Search in plain language</dt><dd>Describe a photo and add a date or place: “sunsets in Lisbon”, “receipts last month”.</dd></div>
+        <div><dt>Videos too</dt><dd>Lumen looks inside your videos and opens them at the moment that matches.</dd></div>
+        <div><dt>Any language</dt><dd>Search in Spanish, Hindi, Japanese and more.</dd></div>
+        <div><dt>Search text inside photos</dt><dd>Words in screenshots, receipts and documents are searchable, so an invoice number finds the photo.</dd></div>
+        <div><dt>Find similar</dt><dd>Start from any photo and see the ones most like it.</dd></div>
+        <div><dt>Albums</dt><dd>Group photos by hand, or save a search as a smart album that fills itself. Export any album as a folder of the originals.</dd></div>
+        <div><dt>Stories and posts</dt><dd>Compose in 9:16, 4:5 or 1:1, then share or download.</dd></div>
+        <div><dt>Insights</dt><dd>A calendar of your photos, a globe of places, trips, collections, and photos from this day in past years.</dd></div>
+        <div><dt>All your folders</dt><dd>Add your Pictures folder, an external drive and old backups, and search them together.</dd></div>
+        <div><dt>Google Photos exports</dt><dd>Open an unzipped Google Takeout folder. Lumen reads the dates, places and people’s names Google saved beside each photo, so “mum at the wedding” works.</dd></div>
+        <div><dt>People</dt><dd>Turn it on and Lumen groups your photos by the faces in them, on your device. Name a person once, then search by name.</dd></div>
+        <div><dt>Free up space</dt><dd>Lumen finds exact copies and screenshots you likely don’t need, groups burst shots and similar photos for you to choose between, and lists your largest videos. Only exact copies and screenshots are selected for you; a RAW file and its JPEG are kept together. Look through them, then move or remove what you choose.</dd></div>
+        <div><dt>Your year in photos</dt><dd>A recap of any year, told as a short story with music: your busiest day, your places and trips, what you photographed most. Share the cards, or save the story as a video.</dd></div>
+        <div><dt>Automatic sync</dt><dd>Photos you add to a folder are indexed by themselves: when you come back to Lumen in the browser, and in the background in the desktop app. You can turn it off.</dd></div>
+        <div><dt>AI assistants</dt><dd>With Lumen Pro in the desktop app, one switch lets an assistant such as Claude search your photos through Lumen. It is off until you turn it on.</dd></div>
+        <div><dt>Portable and offline</dt><dd>Save the index into the folder to search it on any computer. Install Lumen from Chrome or Edge to use it offline.</dd></div>
+      </dl>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy</h2>
+      <ul>
+        <li><b>Nothing is uploaded.</b> Indexing and search run in your browser. There is no account and no analytics.</li>
+        <li><b>Photos are read in place.</b> Files are moved or removed only in Free up space, after you have picked them and confirmed. Lumen writes one file of its own, the index, and only when you ask.</li>
+        <li><b>Faces stay yours.</b> Grouping photos by people is off until you turn it on. The faces are found and compared on your device, nobody has a name until you type one, and turning it off deletes every face and name.</li>
+        <li><b>AI assistants are your choice.</b> Lumen Pro in the desktop app can let an assistant search your library, only while its switch is on. Lumen still sends nothing itself, but what an assistant reads goes to the company that runs it.</li>
+        <li><b>Few downloads.</b> Only the app itself, the search model (200 to 300 MB, once), the text reader’s language data (a few MB, once) and, only if you use them, a language model for other languages (about 225 MB, once), the sharper search model (about 750 MB, once, on computers with a graphics card) and the face model (39 MB, once).</li>
+        <li><b>Sharing leaves out location.</b> Photos you share don’t carry where they were taken, unless you turn that off.</li>
+        <li><b>Under the hood.</b> The search model is SigLIP, running on your graphics card when available. Text is read by Tesseract. Faces are found by YuNet and compared by SFace, both from OpenCV. Place names come from bundled GeoNames data and are never looked up online.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Browsers and formats</h2>
+      <p>Lumen photo search works best in Chrome or Edge on a computer. They allow folder access, automatic sync, export to a real folder, clearing out duplicates and the portable index. In other browsers you open a folder each visit, and albums export as a zip.</p>
+      <p>Photos: JPEG, PNG, WebP, GIF, AVIF, BMP, TIFF, iPhone HEIC and camera RAW (Canon, Nikon, Sony, Fujifilm, Olympus, Panasonic, Pentax, Leica, DNG and more; Lumen uses the full-size preview the camera saves inside each RAW file). Videos: MP4, MOV, M4V, WebM, MKV and 3GP, where your browser can play them. On phones, use Lumen on a computer instead.</p>
+    </section>
+
+    <section>
+      <h2>Not included</h2>
+      <p>No cloud backup, no syncing between devices, no phone app and no photo editing. Lumen is not a backup, so keep your own copies.</p>
+    </section>
+
+    <section id="credits">
+      <h2>Who made it</h2>
+      <p>Lumen is made by <a href="https://github.com/Aaryanxvi" rel="noopener author">Aaryanxvi</a>. It is open source under the Apache 2.0 licence: read the code, run your own copy or help improve it at <a href="https://github.com/Aaryanxvi/lumen-photo-search" rel="noopener">github.com/Aaryanxvi/lumen-photo-search</a>.</p>
+      <p>It stands on other people’s work: the SigLIP search models (Google), Transformers.js and ONNX Runtime, Tesseract for reading text, three.js for the globe, exifr, fflate, libheif for iPhone photos and the Geist typeface. The Earth imagery is by NASA Earth Observatory, place names are from GeoNames (CC BY 4.0) and the map outlines from Natural Earth. The full list, with each licence, is in the repository.</p>
+    </section>
+
+    <section class="faq">
+      <h2>More questions</h2>
+      <details><summary>How does Lumen find a photo from a description?</summary><p>Lumen photo search uses SigLIP, an AI model that relates images to words, running in your browser. It describes each photo once, then matches your words against those descriptions.</p></details>
+      <details><summary>Can I search photos on an external drive or a NAS?</summary><p>Yes, if your computer can open the folder. Save the Lumen photo search index into that folder and it is searchable on any computer without indexing again.</p></details>
+      <details><summary>Why does Lumen download a large file the first time?</summary><p>It is the search model, 200 to 300 MB depending on your device. Lumen photo search runs on your device, so the model downloads once and stays in your browser.</p></details>
+    </section>
+
+    <p><a class="more" href="./">Search your photos with Lumen</a></p>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="footrow">
+      <span class="brand"><svg class="mark" viewBox="-256 -256 512 512" aria-hidden="true" focusable="false"><g clip-path="url(#lm-dusk-rim)"><g class="dk-s"><g transform="rotate(41.4)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#BC8E74"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g><g transform="rotate(92.9)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#D97A4E"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g><g transform="rotate(144.3)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#E8501F"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g><g transform="rotate(195.7)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#B8431C"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g><g transform="rotate(247.1)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#8A3716"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g><g transform="rotate(298.6)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#B8431C"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g><g transform="rotate(350)"><g class="dk-i" clip-path="url(#lm-dusk-n)"><g class="dk-o"><g transform="rotate(-51.42857142857143)" fill="#E8501F"><rect class="dk-i" x="-600" y="-1000" width="1200" height="940"/></g></g></g></g></g></g></svg>Lumen</span>
+      <span>© 2026 <a href="https://github.com/Aaryanxvi" rel="noopener author">Aaryanxvi</a></span>
+      <a href="./about.html">About</a>
+      <a href="./about.html#privacy">Privacy</a>
+      <a href="./desktop.html">Desktop app</a>
+      <a href="https://github.com/Aaryanxvi/lumen-photo-search" rel="noopener">Source code</a>
+      <span class="end credits">Place names: <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> (CC BY 4.0)</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

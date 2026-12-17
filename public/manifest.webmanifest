@@ -1,0 +1,17 @@
+{
+  "name": "Lumen photo search",
+  "short_name": "Lumen",
+  "description": "Private AI photo search that runs in your browser. Nothing is uploaded.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "related_applications": [{ "platform": "webapp", "url": "manifest.webmanifest" }],
+  "background_color": "#120D0A",
+  "theme_color": "#E8501F",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
