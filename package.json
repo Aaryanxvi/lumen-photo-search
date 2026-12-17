@@ -46,7 +46,7 @@
     "electron": "^45.7.0",
     "electron-builder": "^26.18.0",
     "piexifjs": "^1.0.6",
-    "playwright-core": "^1.65.2",
+    "playwright-core": "^1.66.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"
