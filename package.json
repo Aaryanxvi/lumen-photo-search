@@ -1,7 +1,7 @@
 {
   "name": "lumen",
   "private": true,
-  "version": "0.3.3",
+  "version": "1.0.0",
   "description": "Private AI photo search that runs entirely in the browser. Nothing is uploaded.",
   "author": "Aaryanxvi (https://github.com/Aaryanxvi)",
   "license": "Apache-2.0",
